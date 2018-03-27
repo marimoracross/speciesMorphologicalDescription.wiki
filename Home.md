@@ -112,6 +112,10 @@ The KNOWLEDGE table maintains the knowledge acquired by the system. The types of
 
 In order to successfully carry out the texts structuring, the process of tokenization and  POS assignment made by Freeling must be very good. However, due to the semi-structured language of the descriptions, Freeling correctly assigned POS tags only to adverbs, determinants, pronouns, conjunctions, prepositions, numerals, and dates. The POS tags assigned to verbs, names, and adjectives should be revised and in some cases corrected. Performing this review process manually is very time-consuming, so a very simple rule-based learning algorithm was implemented. The algorithm uses bootstrapping to implement an incremental learning process without examples (described in the Graduation Project Documentation).
 
+**Stage-4. Translation of tokens into English.**
+Ontologies are a very valuable and limited resource in the field of Biodiversity Informatics and among those that are available, not many manage translations of terms into Spanish. The Plant Ontology (PO) includes translations into Spanish in the form of synonyms, however, in this research it was decided to use OTO due to the great advantage it has of being a collaborative web application for experts to sort and organize their ontology terms. However, OTO does not integrate synonyms, so to match the character states with those included in OTO it was necessary to translate the terms using first Google Translator (with 82.5% success in the translation of the terms of the descriptions of the book ACRv4) and then the English-Spanish, Spanish-English Glossary for the Mesoamerican Flora was integrated into the system. At the end of the process, a user must manually translate the untranslated terms.
+
+
 
 ## References:
 
