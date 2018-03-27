@@ -1,6 +1,7 @@
 # **Semi-automatic Extraction of Plants Morphological Characters from Taxonomic Descriptions Written in Spanish**
 
 Maria Mora, José Araya
+
 Costa Rica Institute of Technology, School of Computer Engineering
 
 ## **Abstract**
