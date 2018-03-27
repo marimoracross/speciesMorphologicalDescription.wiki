@@ -91,7 +91,13 @@ The process of chunks standardization does the following:
 * Delete spaces between hyphens and numbers. The numbers and hyphens must always be contiguous, for example it must be (-8) and not (- 8). Regular expressions are used to eliminate spaces.
 * Delete hyphens between a number and the parentheses. In other words, cases like (6-) must be replaced as (6). The numbers in parentheses are used in the descriptions of plants to document atypical ranges (explained in Appendix IV of the Graduation Project Documentation).
 
+**Stage 3. Semi-automatic learning of structures names and characters states.**
+The knowledge base is key to the proper functioning of the system because it typifies all structures, character states, and other knowledge of the application area. The content of the knowledge base is used to correct the role assigned by Freeling to the different tokens.
 
+The knowledge base is updated during the learning process of the system, the user must at the end of the process, verify that the knowledge acquired by the system is correct. At the end of the process, the user performs the following tasks:
+* Select the tokens that are used in the definition of areas in a particular book, for example, in "(8,5) 14,5-33 × (4) 6-14 cm" the token "×" must be defined as an area indicator (type = G).
+* Select the names or adjectives that can act as modifiers of a structure. A modifier, according to Cui in [33], delimits the set of objects to which the characters and states apply. Example: in the phrase "ramitas jóvenes" the adjective young acts as a modifier since it restricts the scope of the "ramitas" to only young.
+* Verify that the knowledge acquired has been correctly typed by the system.
 
 
 ## References:
