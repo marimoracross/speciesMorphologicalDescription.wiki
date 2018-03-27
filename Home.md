@@ -110,6 +110,8 @@ The KNOWLEDGE table maintains the knowledge acquired by the system. The types of
 * T = Character name. Example "height", "color" or "thickness".
 * R = Constraints of structure or characters. They are usually adverbs like "frequently" or "longitudinally".
 
+In order to successfully carry out the texts structuring, the process of tokenization and  POS assignment made by Freeling must be very good. However, due to the semi-structured language of the descriptions, Freeling correctly assigned POS tags only to adverbs, determinants, pronouns, conjunctions, prepositions, numerals, and dates. The POS tags assigned to verbs, names, and adjectives should be revised and in some cases corrected. Performing this review process manually is very time-consuming, so a very simple rule-based learning algorithm was implemented. The algorithm uses bootstrapping to implement an incremental learning process without examples (described in the Graduation Project Documentation).
+
 
 ## References:
 
