@@ -3,7 +3,7 @@
 Maria Mora, José Araya
 Costa Rica Institute of Technology, School of Computer Engineering
 
-Abstract
+**Abstract**
 
 Taxonomic literature keeps records of the planet's biodiversity and gives access to the knowledge needed for its sustainable management. Unfortunately, most of the taxonomic information is available in scientific publications in text format.  The amount of publications generated is very large; therefore to process it manually is a complex and very expensive activity.  The Biodiversity Heritage Library (BHL) estimates that there are more than 120 million of pages published in over 5.4 million of books since 1469, plus about 800,000 monographs and 40,000 journal titles (12,500 of these are current) [6].
  
@@ -14,21 +14,30 @@ This project presents an algorithm based on computational linguistics techniques
 Keywords:  Information Extraction, Natural Language Processing, Machine Learning, Biodiversity Informatics. 
 
 
-Project Requirements (to implement the project we used):
+**Project Requirements:**
 * Freeling 3.1
 * PostgreSQL
 * Eclipse
 * Ubuntu 14.04 (trusty) 
 
-This site includes a copy of:
-* The database structure (a data backup) 
+**This site includes a copy of:**
+* The database structure (a PostgreSQL database backup) 
 * Results of processing more that 700 morphological description (XML files) (/examples). 
 * <a href="https://repositoriotec.tec.ac.cr/handle/2238/6772">Graduation Project (Master's Degree in Computer Science) Costa Rica Institute of Technology, School of Computer Engineering, 2016</a>
 
+**How to Process a New Book?**
+
 The Entity - Relationship Diagram
 <a href="https://github.com/marimoracross/speciesMorphologicalDescription/blob/master/images/ERD.png">
-<img border="0" alt="ERD" src="ERD.png" height="600">
-</a>
+<img border="0" alt="ERD" src="ERD.png" height="600"></a>  shows the entities used by the algorithm. 
+
+To process a new book:
+1. Create a new book record (table BOOK).
+2. Include a new record for each taxon description that is part of the new book (included in 1.).  Use table (TAXON_DESCRIPTION).
+3. Delete all records from tables CLAUSE, CHUNK, TOKEN, BIOLOGICAL_ENTITY and CHARACTER.
+4. Run the algorithm.
+5. Results are included in  BIOLOGICAL_ENTITY (name of the plant parts) and CHARACTER (characters associated to each plant part). 
+
 
 
 
