@@ -29,7 +29,7 @@ Keywords:  Information Extraction, Natural Language Processing, Machine Learning
 
 The Entity - Relationship Diagram
 <a href="https://github.com/marimoracross/speciesMorphologicalDescription/blob/master/images/ERD.png">
-<img border="0" alt="ERD" src="ERD.png" height="600"></a>  shows the entities used by the algorithm. 
+<img border="0" alt="ERD" src="ERD.png" height="600"></a>  shows the database entities used by the algorithm. 
 
 To process a new book:
 1. Create a new book record (table BOOK).
