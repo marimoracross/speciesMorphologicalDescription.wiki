@@ -23,7 +23,7 @@ Keywords:  Information Extraction, Natural Language Processing, Machine Learning
 ## **This site includes a copy of:**
 * The database structure (a PostgreSQL database backup) 
 * Results of processing more that 700 morphological description (XML files) (/examples). 
-* <a href="https://repositoriotec.tec.ac.cr/handle/2238/6772">Graduation Project (Master's Degree in Computer Science) Costa Rica Institute of Technology, School of Computer Engineering, 2016</a>
+* <a href="https://repositoriotec.tec.ac.cr/handle/2238/6772">Graduation Project Documentation (Master's Degree in Computer Science) Costa Rica Institute of Technology, School of Computer Engineering, 2016</a> (Spanish)
 
 ## **How to Process a New Book?**
 
@@ -87,9 +87,14 @@ T8L5:  hojas simples , alternas , ( 8,5) 14,5-33 × ( 4) 6-14 cm , oblongas a ob
 
 Table 1:  List of chunks generated from clause T8L5 of the _Quercus insignis_ description of the ACRv4 book.
 
+The process of chunks standardization does the following:
+* Delete spaces between hyphens and numbers. The numbers and hyphens must always be contiguous, for example it must be (-8) and not (- 8). Regular expressions are used to eliminate spaces.
+* Delete hyphens between a number and the parentheses. In other words, cases like (6-) must be replaced as (6). The numbers in parentheses are used in the descriptions of plants to document atypical ranges (explained in Appendix IV of the Graduation Project Documentation).
 
 
-References:
+
+
+## References:
 
 [1]	D. Hobern, A. Apostolico, E. Arnaud, J. C. Bello, D. Canhos, G. Dubois, D. Field, E. García, A. Hardisty, J. Harrison, B. Heidorn, L. Krishtalke, E. Mata, R. Page, C. Parr, J. Price, and S. Willoughby, “Global Biodiversity Informatics Outlook: Delivering Biodiversity Knowledge in the Information Age,” 2012.
 
