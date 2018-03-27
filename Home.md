@@ -22,8 +22,13 @@ Project Requirements (to implement the project we used):
 
 This site includes a copy of:
 * The database structure (a data backup) 
-* Results of processing more that 700 morphological description (XML files).
+* Results of processing more that 700 morphological description (XML files) (/examples). 
 * <a href="https://repositoriotec.tec.ac.cr/handle/2238/6772">Graduation Project (Master's Degree in Computer Science) Costa Rica Institute of Technology, School of Computer Engineering, 2016</a>
+
+The Entity - Relationship Diagram
+<img border="0" alt=“ERD” src="speciesMorphologicalDescription/images/ERD.png " height=“400">
+
+
 
 
 
