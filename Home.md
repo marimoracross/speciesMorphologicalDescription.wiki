@@ -26,8 +26,8 @@ This site includes a copy of:
 * <a href="https://repositoriotec.tec.ac.cr/handle/2238/6772">Graduation Project (Master's Degree in Computer Science) Costa Rica Institute of Technology, School of Computer Engineering, 2016</a>
 
 The Entity - Relationship Diagram
-<a href="https://github.com/marimoracross/speciesMorphologicalDescription/blob/master/images/">
-<img border="0" alt="ERD" src="ERD.png" height="400">
+<a href="https://github.com/marimoracross/speciesMorphologicalDescription/blob/master/images/ERD.png">
+<img border="0" alt="ERD" src="ERD.png" height="600">
 </a>
 
 
