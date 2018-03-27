@@ -13,11 +13,11 @@ This project presents an algorithm based on computational linguistics techniques
 Keywords:  Information Extraction, Natural Language Processing, Machine Learning, Biodiversity Informatics. 
 
 
-Project Requirements
+Project Requirements (to implement the project we used):
 * Freeling 3.1
 * PostgreSQL
 * Eclipse
-* We used Ubuntu 14.04 (trusty) 
+* Ubuntu 14.04 (trusty) 
 
 This site includes a copy of:
 * The database structure (a data backup) 
