@@ -99,6 +99,17 @@ The knowledge base is updated during the learning process of the system, the use
 * Select the names or adjectives that can act as modifiers of a structure. A modifier, according to Cui in [33], delimits the set of objects to which the characters and states apply. Example: in the phrase "ramitas jóvenes" the adjective young acts as a modifier since it restricts the scope of the "ramitas" to only young.
 * Verify that the knowledge acquired has been correctly typed by the system.
 
+The KNOWLEDGE table maintains the knowledge acquired by the system. The types of knowledge that can be included are listed below:
+
+* E = Structure or substructure.
+* A = State of a character, in many cases it is an adjective. For example "rounded", "obtuse" or "abrupt-acuminate".
+* M = Structure modifiers. Examples: "adult", "young", "female" or "male".
+* U = Unit of measurement. For example "cm.", "mm." Or "m."
+* G = Area. Example "x" or "by".
+* V = Verb. Example: "covers", "described" or "are".
+* T = Character name. Example "height", "color" or "thickness".
+* R = Constraints of structure or characters. They are usually adverbs like "frequently" or "longitudinally".
+
 
 ## References:
 
